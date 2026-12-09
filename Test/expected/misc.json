@@ -1,0 +1,195 @@
+{
+ "area": "misc",
+ "source": "legacy-start",
+ "python": "3.10.22",
+ "django": "4.0.10",
+ "wagtail": "2.16.3",
+ "entries": {
+  "G1": {
+   "id": "G1",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": [
+    "Gallery",
+    "Some of our best-baked images, from around the world.",
+    "Breads 1",
+    "Breads 2",
+    "Breads 3",
+    "Breads 4",
+    "Breads 5",
+    "Breads 6",
+    "Yeast",
+    "Bedouins",
+    "Ølandshvedebrød",
+    "Soda Bread",
+    "Sandwich Bread"
+   ]
+  },
+  "G2": {
+   "id": "G2",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": [
+    "About",
+    "Welcome to the Wagtail Demo Site!",
+    "If you've gotten this far, congratulations - you're running an instance of a killer content manageme",
+    "the framework for perfectionists with deadlines.",
+    "What does Wagtail get you that Django alone does not?",
+    "Focus on content creators/managers, rather than developers (but developer-friendly!)",
+    "\"Page-centric\" content modeling",
+    "Beautiful, modern, intuitive user interface optimized for content people"
+   ]
+  },
+  "X1": {
+   "id": "X1",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": {
+    "/": [
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "/blog/": [
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "/breads/": [
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "/about/": [
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "/locations/": [
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "/gallery/": [
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "/contact-us/": [
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  "X2": {
+   "id": "X2",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": {
+    "status": 200,
+    "paths": [
+     "/",
+     "/breads/",
+     "/breads/anadama-bread/",
+     "/breads/anpan/",
+     "/breads/appam-hoppers/",
+     "/breads/arepa/",
+     "/breads/bagel/",
+     "/breads/baguette-french-stick-french-bread/",
+     "/breads/bammy/",
+     "/breads/bazin/",
+     "/breads/bhakri/",
+     "/breads/black-bread/",
+     "/breads/bolani/",
+     "/locations/",
+     "/locations/new-york/",
+     "/locations/reykjavik/",
+     "/locations/london/",
+     "/locations/wellington/",
+     "/locations/hofn/",
+     "/locations/akranes/",
+     "/blog/",
+     "/blog/wild-yeast/",
+     "/blog/bread-circuses/",
+     "/blog/icelandic-baking/",
+     "/blog/joy-baking-soda/",
+     "/blog/sliced-bread/",
+     "/blog/desserts-benefits/",
+     "/gallery/",
+     "/contact-us/",
+     "/about/"
+    ]
+   }
+  },
+  "X3": {
+   "id": "X3",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": {
+    "status": 404,
+    "lines": [
+     "Page not found",
+     "Sorry, this page could not be found."
+    ],
+    "menu": [
+     [
+      "Breads",
+      "/breads/"
+     ],
+     [
+      "Locations",
+      "/locations/"
+     ],
+     [
+      "Blog",
+      "/blog/"
+     ],
+     [
+      "Gallery",
+      "/gallery/"
+     ],
+     [
+      "Contact Us",
+      "/contact-us/"
+     ],
+     [
+      "About",
+      "/about/"
+     ]
+    ],
+    "footer": [
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  "X4": {
+   "id": "X4",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": 404
+  }
+ }
+}

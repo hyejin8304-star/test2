@@ -1,0 +1,166 @@
+{
+ "area": "home",
+ "source": "legacy-start",
+ "python": "3.10.22",
+ "django": "4.0.10",
+ "wagtail": "2.16.3",
+ "entries": {
+  "H1": {
+   "id": "H1",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": [
+    "Welcome to the Wagtail Bakery!",
+    "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+    "Learn more about Wagtail"
+   ]
+  },
+  "H2": {
+   "id": "H2",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": {
+    "heading_and_intro": [
+     "Our most excellent bread",
+     "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby."
+    ],
+    "breads": [
+     [
+      "/breads/anadama-bread/",
+      ""
+     ],
+     [
+      "/breads/anadama-bread/",
+      "Anadama"
+     ],
+     [
+      "/breads/anpan/",
+      ""
+     ],
+     [
+      "/breads/anpan/",
+      "Anpan"
+     ],
+     [
+      "/breads/appam-hoppers/",
+      ""
+     ],
+     [
+      "/breads/appam-hoppers/",
+      "Appam"
+     ],
+     [
+      "/breads/arepa/",
+      ""
+     ],
+     [
+      "/breads/arepa/",
+      "Arepa"
+     ]
+    ]
+   }
+  },
+  "H3": {
+   "id": "H3",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": {
+    "heading_present": true,
+    "locations": [
+     [
+      "/locations/new-york/",
+      []
+     ],
+     [
+      "/locations/new-york/",
+      [
+       "Hof"
+      ]
+     ],
+     [
+      "/locations/reykjavik/",
+      []
+     ],
+     [
+      "/locations/reykjavik/",
+      [
+       "Reykjavik"
+      ]
+     ],
+     [
+      "/locations/london/",
+      []
+     ],
+     [
+      "/locations/london/",
+      [
+       "Vik"
+      ]
+     ]
+    ]
+   }
+  },
+  "H4": {
+   "id": "H4",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": {
+    "heading_present": true,
+    "posts": [
+     [
+      "/blog/wild-yeast/",
+      [
+       "Tracking Wild Yeast"
+      ]
+     ],
+     [
+      "/blog/bread-circuses/",
+      [
+       "Bread and Circuses"
+      ]
+     ],
+     [
+      "/blog/icelandic-baking/",
+      [
+       "The Great Icelandic Baking Show"
+      ]
+     ],
+     [
+      "/blog/joy-baking-soda/",
+      [
+       "The Joy of (Baking) Soda"
+      ]
+     ],
+     [
+      "/blog/sliced-bread/",
+      [
+       "The Greatest Thing Since Sliced Bread"
+      ]
+     ],
+     [
+      "/blog/desserts-benefits/",
+      [
+       "Desserts with Benefits"
+      ]
+     ]
+    ]
+   }
+  },
+  "H5": {
+   "id": "H5",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": "Wagtail demo bakery Home"
+  }
+ }
+}

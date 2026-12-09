@@ -1,0 +1,139 @@
+{
+ "area": "data",
+ "source": "legacy-start",
+ "python": "3.10.22",
+ "django": "4.0.10",
+ "wagtail": "2.16.3",
+ "entries": {
+  "D10": {
+   "id": "D10",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": 1
+  },
+  "D1": {
+   "id": "D1",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": 31
+  },
+  "D2": {
+   "id": "D2",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": {
+    "base.HomePage": 1,
+    "breads.BreadsIndexPage": 1,
+    "breads.BreadPage": 11,
+    "locations.LocationsIndexPage": 1,
+    "locations.LocationPage": 6,
+    "blog.BlogIndexPage": 1,
+    "blog.BlogPage": 6,
+    "base.GalleryPage": 1,
+    "base.FormPage": 1,
+    "base.StandardPage": 1
+   }
+  },
+  "D3": {
+   "id": "D3",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": {
+    "live": 31,
+    "not_live": 0
+   }
+  },
+  "D4": {
+   "id": "D4",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": 37
+  },
+  "D5": {
+   "id": "D5",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": 0
+  },
+  "D6": {
+   "id": "D6",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": [
+    "Lightnin' Hopkins",
+    "Muddy Waters",
+    "Olivia Ava",
+    "Roberta Johnson"
+   ]
+  },
+  "D7": {
+   "id": "D7",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": 13
+  },
+  "D8": {
+   "id": "D8",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": [
+    [
+     "Subject",
+     "singleline",
+     true,
+     ""
+    ],
+    [
+     "Your Name",
+     "singleline",
+     true,
+     ""
+    ],
+    [
+     "Your Email",
+     "email",
+     true,
+     ""
+    ],
+    [
+     "Purpose",
+     "dropdown",
+     true,
+     "Comment, Question, Feedback"
+    ],
+    [
+     "Body",
+     "multiline",
+     true,
+     ""
+    ]
+   ]
+  },
+  "D9": {
+   "id": "D9",
+   "source": "legacy-start",
+   "python": "3.10.22",
+   "django": "4.0.10",
+   "wagtail": "2.16.3",
+   "value": 1
+  }
+ }
+}
